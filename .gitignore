@@ -1,0 +1,48 @@
+# ======================
+# Python cache
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+
+# ======================
+# Virtual environment
+# ======================
+nlp-venv/
+venv/
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+*.ipynb
+
+# ======================
+# Dataset (exclude)
+# ======================
+english_to_german.csv
+
+# ======================
+# Model weights
+# ======================
+*.pth
+
+# ======================
+# Tokenizers / vocab (generated)
+# ======================
+tokens_en.pkl
+tokens_de.pkl
+vocab_trg.pkl
+
+# ======================
+# OS junk
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Processed datasets
+# ======================
+eng2ge/
+*.en
+*.de
